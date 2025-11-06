@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+    --background: 0 0% 100%;
+    --foreground: 0 0% 8%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 8%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 8%;
+    --primary: 0 0% 8%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 37 100% 50%;
+    --secondary-foreground: 0 0% 100%;
+    --accent: 197 79% 60%;
+    --accent-foreground: 0 0% 100%;
+    --legacy-pink: 349 91% 60%;
+    --legacy-blue: 210 75% 54%;
+    --legacy-orange: 37 100% 50%;
+    --legacy-cyan: 197 79% 60%;
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 40%;
+    --destructive: 349 91% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 197 79% 60%;
+    --radius: .75rem;
+    --gradient-primary: linear-gradient(135deg, hsl(37 100% 50%), hsl(349 91% 60%));
+    --gradient-accent: linear-gradient(135deg, hsl(197 79% 60%), hsl(210 75% 54%));
+    --gradient-overlay: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, .9) 100%);
+    --shadow-soft: 0 4px 20px rgba(0, 0, 0, .08);
+    --shadow-medium: 0 8px 30px rgba(0, 0, 0, .12);
+    --shadow-colored: 0 10px 40px rgba(72, 202, 237, .2);
+    --transition-smooth: all .3s cubic-bezier(.4, 0, .2, 1);
+}
+
+.section-supporting{
+    padding: 2.5rem 0 5rem;
+}
+
+.supporting{
+    &-block{
+        border: 2px solid hsl( var( --accent ) / 0.3);
+        padding: 1rem;
+        @media screen and (min-width: 768px) {
+            padding: 3rem;
+        }
+        > p{
+            color: hsl(var(--muted-foreground));
+            font-size: 1.125rem;
+            line-height: 1.625;
+        }
+    }
+    &__title{
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        margin: 0 0 16px;
+        @media screen and (min-width: 768px) {
+            font-size: 2.25rem;
+            line-height: 2.5rem;
+        }
+        &--icon{
+            background: var( --gradient-accent );
+            width: 64px;
+            height: 64px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            img{
+                width: 32px;
+                height: 32px;
+            }
+        }
+        &--content{
+            color: hsl( var( --foreground ) );
+            font-size: 1.875rem;
+            line-height: 2.25rem;
+            font-weight: 700;
+        }
+    }
+}

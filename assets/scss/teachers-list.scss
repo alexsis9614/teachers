@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+    --background: 0 0% 100%;
+    --foreground: 0 0% 8%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 8%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 8%;
+    --primary: 0 0% 8%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 37 100% 50%;
+    --secondary-foreground: 0 0% 100%;
+    --accent: 197 79% 60%;
+    --accent-foreground: 0 0% 100%;
+    --legacy-pink: 349 91% 60%;
+    --legacy-blue: 210 75% 54%;
+    --legacy-orange: 37 100% 50%;
+    --legacy-cyan: 197 79% 60%;
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 40%;
+    --destructive: 349 91% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 197 79% 60%;
+    --radius: .75rem;
+    --gradient-primary: linear-gradient(135deg, hsl(37 100% 50%), hsl(349 91% 60%));
+    --gradient-accent: linear-gradient(135deg, hsl(197 79% 60%), hsl(210 75% 54%));
+    --gradient-overlay: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, .9) 100%);
+    --shadow-soft: 0 4px 20px rgba(0, 0, 0, .08);
+    --shadow-medium: 0 8px 30px rgba(0, 0, 0, .12);
+    --shadow-colored: 0 10px 40px rgba(72, 202, 237, .2);
+    --transition-smooth: all .3s cubic-bezier(.4, 0, .2, 1);
+}
+
+.teachers-section{
+    padding-bottom: 3rem;
+    .button-watch{
+        padding: 0.5rem 1rem;
+        border: 1px solid hsl(var(--accent) / .3);
+        font-size: 0.875rem;
+        line-height: 1.25rem;
+        font-weight: 500;
+        --tw-space-y-reverse: 0;
+        margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse)));
+        margin-bottom: calc(1rem * var(--tw-space-y-reverse));
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        color: hsl( var( --card-foreground ) );
+        outline: none;
+        text-decoration: none;
+        svg{
+            width: 16px;
+            height: 16px;
+        }
+        &:hover{
+            background-color: hsl( var( --accent ) );
+            color: hsl( var( --accent-foreground ) );
+            outline: none;
+            text-decoration: none;
+        }
+    }
+}
+
+.teacher{
+    &-card{
+        display: flex;
+        flex-direction: column;
+        padding: 1.5rem;
+        gap: 1.5rem;
+        border-radius: 12px;
+        border: 1px solid hsl(var(--border));
+        margin: 24px 0 0;
+        &:first-child{
+            margin-top: 0;
+        }
+        @media screen and (min-width: 768px) {
+            flex-direction: row;
+        }
+    }
+    &-photo{
+        width: 128px;
+        height: 128px;
+        border-radius: 50%;
+        background: hsl( var( --accent ) );
+        overflow: hidden;
+        font-size: 30px;
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        --tw-ring-color: hsl(var(--accent) / .2);
+        img{
+            max-width: 100%;
+            width: 100%;
+            height: 100%;
+        }
+    }
+    &-name{
+        color: hsl( var( --foreground ) );
+    }
+    &-position{
+        color: hsl( var( --secondary ) );
+    }
+    &-description{
+        color: hsl( var( --muted-foreground ) );
+        --tw-space-y-reverse: 0;
+        margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse)));
+        margin-bottom: calc(1rem * var(--tw-space-y-reverse));
+        font-size: 16px;
+        line-height: 26px;
+    }
+}
